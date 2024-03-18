@@ -6,7 +6,7 @@ Items:
 * Personal Disc Player
 * Personal Book Reader
 * Musical Instruments
-* Music Discs
+* [Music Discs](https://github.com/DentedLeft/Dented-Modding/wiki/Music-Discs)
 
 Blocks:
 * Chiseled Disc Rack
