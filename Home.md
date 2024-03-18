@@ -1,5 +1,11 @@
-Welcome to the Dented Modding wiki!
+### Welcome to the Dented Modding Wiki!
+Use the sidebar to browse.
 
-> Mods:
-> * [Chance & Choice](https://github.com/DentedLeft/Dented-Modding/wiki/Chance-&-Choice)
-> * [Jamming](https://github.com/DentedLeft/Dented-Modding/wiki/Jamming)
+If you have an issue or feature request with a mod or documentation, open a new [issue](https://github.com/DentedLeft/Dented-Modding/issues).
+
+### Credits
+> 
+
+> 
+
+> Documentation
