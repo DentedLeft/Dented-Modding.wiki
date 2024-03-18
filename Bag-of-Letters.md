@@ -1,4 +1,4 @@
-Right click to use, which displays a random letter out of 26 letters. The letter is also added to the item's tooltip.
+Right click to use, which displays a random letter of of the English alphabet. The letter is also added to the item's tooltip.
 
 Sneak + right click to shuffle, which clears the item's tooltip.
 
