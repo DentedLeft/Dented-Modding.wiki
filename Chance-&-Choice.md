@@ -1,5 +1,7 @@
 Chance & Choice is a mod about gaming.
 
+[View mod on Modrinth](https://modrinth.com/mod/chance-choice)
+
 Items:
 * Big Die
 * Coin
