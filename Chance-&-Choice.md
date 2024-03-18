@@ -1,3 +1,5 @@
+Chance & Choice is a mod about gaming.
+
 Items:
 * Big Die
 * Coin
