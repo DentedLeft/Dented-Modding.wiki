@@ -1,5 +1,5 @@
 Welcome to the Dented Modding wiki!
 
 > Mods:
-> * Chance & Choice
+> * [Chance & Choice](https://github.com/DentedLeft/Dented-Modding/wiki/Chance-&-Choice)
 > * Jamming
