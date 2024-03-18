@@ -13,5 +13,5 @@ Can be used at a Disc Cutter with specific cutting items to craft Music Discs.
 | Quartz | Nether Music Discs |
 | Netherite Scrap | Music Disc - Pigstep |
 | Shulker Shell | The End Music Discs |
-| Emerald | Menu Music Discs |
+| Emerald | Menu Music Discs (except for Music Disc - Alpha) |
 | Dragon Egg | Music Disc - Alpha |
