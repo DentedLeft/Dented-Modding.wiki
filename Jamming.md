@@ -6,8 +6,10 @@ Items:
 * Personal Disc Player
 * Personal Book Reader
 * Musical Instruments
+
 Blocks:
 * Chiseled Disc Rack
 * Disc Cutter
+
 Villager:
 * Melophile
