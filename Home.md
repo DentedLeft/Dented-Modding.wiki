@@ -1,5 +1,5 @@
 ### Welcome to the Dented Modding Wiki!
-Use the sidebar to browse.
+Use the sidebar to navigate.
 
 [View our mods on Modrinth](https://modrinth.com/user/dentedleft)
 
