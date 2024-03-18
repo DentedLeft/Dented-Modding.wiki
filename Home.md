@@ -10,6 +10,5 @@ If you have an bug report or feature request regarding a mod or documentation, o
 * The Dented Modding Team
 > Assets
 * The Dented Modding Team
-* theScarlet_
 > Documentation
 * The Dented Modding Team
