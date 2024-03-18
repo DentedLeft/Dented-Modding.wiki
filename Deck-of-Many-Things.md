@@ -1,0 +1,1 @@
+Can be used with the [Chance Table](https://github.com/DentedLeft/Dented-Modding/wiki/Chance-Table), with a unique effect for each card.
