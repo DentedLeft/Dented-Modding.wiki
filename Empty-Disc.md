@@ -1,6 +1,6 @@
 Results in a scratching sound when played in a Jukebox or Personal Disc Player.
 
-Can be used at a Disc Cutter with specific cutting items to craft Music Discs.
+Can be used at a Disc Cutter with specific cutting items to craft [Music Discs](https://github.com/DentedLeft/Dented-Modding/wiki/Music-Discs).
 
 | Cutting Item | Craftable Discs |
 |-|-|
