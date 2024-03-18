@@ -2,7 +2,7 @@ Jamming is a mod about music.
 
 [View mod on Modrinth](https://modrinth.com/project/jamming)
 
-Items:
+### Items
 * [Empty Disc](https://github.com/DentedLeft/Dented-Modding/wiki/Empty-Disc)
 * [Tuning Fork](https://github.com/DentedLeft/Dented-Modding/wiki/Tuning-Fork)
 * Personal Disc Player
@@ -10,9 +10,9 @@ Items:
 * Musical Instruments
 * [Music Discs](https://github.com/DentedLeft/Dented-Modding/wiki/Music-Discs)
 
-Blocks:
+### Blocks
 * Chiseled Disc Rack
 * Disc Cutter
 
-Villager:
+### Villager
 * Melophile
