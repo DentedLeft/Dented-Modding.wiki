@@ -9,7 +9,7 @@ Can be used at a Disc Cutter with specific cutting items to craft Music Discs.
 | Ender Pearl | Music Disc - otherside |
 | Pottery Sherd | Music Disc - Relic |
 | Echo Shard | Music Disc - 5
-| Nautilus Shell | Underwater Discs |
+| Nautilus Shell | Underwater Music Discs |
 | Quartz | Nether Music Discs |
 | Netherite Scrap | Music Disc - Pigstep |
 | Shulker Shell | The End Music Discs |
