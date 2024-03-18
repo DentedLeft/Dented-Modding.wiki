@@ -4,7 +4,7 @@ Can be used at a Disc Cutter with specific cutting items to craft Music Discs.
 
 | Cutting Item | Craftable Discs |
 |-|-|
-| Diamond | Creeper-dropped Music Discs |
+| Diamond | [Creeper-dropped Music Discs](https://minecraft.wiki/w/Music_Disc#Mob_loot) |
 | Amethyst Shard | Overworld Music Discs |
 | Ender Pearl | Music Disc - otherside |
 | Pottery Sherd | Music Disc - Relic |
@@ -14,4 +14,4 @@ Can be used at a Disc Cutter with specific cutting items to craft Music Discs.
 | Netherite Scrap | Music Disc - Pigstep |
 | Shulker Shell | The End Music Discs |
 | Emerald | Menu Music Discs |
-| Dragon Egg | Music Disc - Alpha
+| Dragon Egg | Music Disc - Alpha |
