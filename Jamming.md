@@ -1,7 +1,7 @@
 Jamming is a mod about music.
 
 Items:
-* Empty Disc
+* [Empty Disc](https://github.com/DentedLeft/Dented-Modding/wiki/Empty-Disc)
 * Tuning Fork
 * Personal Disc Player
 * Personal Book Reader
