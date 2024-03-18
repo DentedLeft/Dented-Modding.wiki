@@ -2,7 +2,7 @@ Chance & Choice is a mod about gaming.
 
 [View mod on Modrinth](https://modrinth.com/mod/chance-choice)
 
-Items:
+### Items
 * Big Die
 * Coin
 * Dice
@@ -12,8 +12,8 @@ Items:
 * Deck of Many Things
 * Puzzle Box
 
-Blocks:
+### Blocks
 * Chance Table
 
-Villager:
+### Villager
 * Gamer
