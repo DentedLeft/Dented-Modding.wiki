@@ -2,4 +2,4 @@ Welcome to the Dented Modding wiki!
 
 > Mods:
 > * [Chance & Choice](https://github.com/DentedLeft/Dented-Modding/wiki/Chance-&-Choice)
-> * Jamming
+> * [Jamming](https://github.com/DentedLeft/Dented-Modding/wiki/Jamming)
