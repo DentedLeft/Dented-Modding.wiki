@@ -1,5 +1,7 @@
-Right click to use, which adds a random letter to the item's tooltip.
+Right click to use, which displays a random letter out of 26 letters. The letter is also added to the item's tooltip.
 
-Sneak + right click to shuffle, clearing the tooltip.
+Sneak + right click to shuffle, which clears the item's tooltip.
 
 Bag automatically shuffles after drawing 10 letters.
+
+Can be used at Chance Table to broadcast a random letter to server chat.
