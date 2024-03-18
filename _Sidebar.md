@@ -1,4 +1,4 @@
-* [Home](https://github.com/DentedLeft/Dented-Modding/wiki)
+[Home](https://github.com/DentedLeft/Dented-Modding/wiki)
 
 > Mods
 > * [Chance & Choice](https://github.com/DentedLeft/Dented-Modding/wiki/Chance-&-Choice)
