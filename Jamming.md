@@ -1,5 +1,7 @@
 Jamming is a mod about music.
 
+[View mod on Modrinth](https://modrinth.com/project/jamming)
+
 Items:
 * [Empty Disc](https://github.com/DentedLeft/Dented-Modding/wiki/Empty-Disc)
 * [Tuning Fork](https://github.com/DentedLeft/Dented-Modding/wiki/Tuning-Fork)
