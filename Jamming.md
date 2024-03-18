@@ -6,6 +6,7 @@ Items:
 * Personal Disc Player
 * Personal Book Reader
 * Musical Instruments
+* Music Discs
 
 Blocks:
 * Chiseled Disc Rack
