@@ -1,4 +1,4 @@
-Jamming adds 51 Music Discs.
+Jamming adds 51 Music Discs, crafted using [Empty Discs](https://github.com/DentedLeft/Dented-Modding/wiki/Empty-Disc).
 
 <details>
 <summary>34 Overworld Music Discs</summary>
