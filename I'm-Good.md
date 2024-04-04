@@ -6,8 +6,8 @@ I'm Good is a mod about increased difficulty.
 
 * [Bark](https://github.com/DentedLeft/Dented-Modding/wiki/Bark)
 * [Chain Mesh](https://github.com/DentedLeft/Dented-Modding/wiki/Chain-Mesh)
-* [Copper Tools & Armor](https://github.com/DentedLeft/Dented-Modding/wiki/Copper-Set)
-* [Flour & Unbaked Foods](https://github.com/DentedLeft/Dented-Modding/wiki/Flour-Unbaked)
+* [Copper Tools & Armor](https://github.com/DentedLeft/Dented-Modding/wiki/Copper-Tools-&-Armor)
+* [Flour & Unbaked Foods](https://github.com/DentedLeft/Dented-Modding/wiki/Flour-&-Unbaked-Foods)
 * [Horse Armor](https://github.com/DentedLeft/Dented-Modding/wiki/Horse-Armor)
 * [Leathers](https://github.com/DentedLeft/Dented-Modding/wiki/Leathers)
 * [Nuggets](https://github.com/DentedLeft/Dented-Modding/wiki/Nuggets)
