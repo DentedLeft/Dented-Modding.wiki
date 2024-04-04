@@ -5,4 +5,4 @@
 
 > Discontentment Mods
 > * [Disenchanted](https://github.com/DentedLeft/Dented-Modding/wiki/Disenchanted)
-> * [I'm Good](https://github.com/DentedLeft/Dented-Modding/wiki/Im-Good)
+> * [I'm Good](https://github.com/DentedLeft/Dented-Modding/wiki/I'm-Good)
