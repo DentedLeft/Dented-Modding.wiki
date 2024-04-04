@@ -1,4 +1,4 @@
-Chance & Choice is a mod about gaming.
+Chance & Choice is a mod about random chance and gaming.
 
 [View mod on Modrinth](https://modrinth.com/mod/chance-choice)
 
