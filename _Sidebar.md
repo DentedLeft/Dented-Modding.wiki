@@ -4,4 +4,4 @@
 > * [Jamming](https://github.com/DentedLeft/Dented-Modding/wiki/Jamming)
 
 > Discontentment Mods
-> * [I'm Good](https://github.com/DentedLeft/Dented-Modding/wiki/I'm-Good)
+> * [Slow Your Roll](https://github.com/DentedLeft/Dented-Modding/wiki/Slow-Your-Roll)
