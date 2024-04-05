@@ -1,6 +1,6 @@
-I'm Good is a mod about increased difficulty.
+Slow Your Roll is a mod about slowing down game progression.
 
-[View mod on Modrinth](https://modrinth.com/mod/im-good)
+[View mod on Modrinth](https://modrinth.com/mod/slow-your-roll)
 
 ### Items
 
