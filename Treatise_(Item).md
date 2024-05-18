@@ -1,0 +1,1 @@
+The Treatise contains documentation for all installed Dented Modding mods.
