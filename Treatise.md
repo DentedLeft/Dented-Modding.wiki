@@ -4,4 +4,4 @@ Treatise is a mod about documentation.
 
 ### Items
 
-* [Treatise](https://github.com/DentedLeft/Dented-Modding/wiki/Treatise_(Item))
+* [Treatise](https://github.com/DentedLeft/Dented-Modding/wiki/Treatise (Item))
