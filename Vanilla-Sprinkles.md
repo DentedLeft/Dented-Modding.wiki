@@ -1,4 +1,4 @@
-Vanilla is a mod about sprinkling a layer on top of vanilla.
+Vanilla Sprinkles is a mod about sprinkling a layer on top of vanilla.
 
 [View mod on Modrinth](https://modrinth.com/mod/vanilla-sprinkles)
 
