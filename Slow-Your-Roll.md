@@ -5,7 +5,7 @@ Slow Your Roll is a mod about slowing down game progression.
 ### Gameplay Changes
 * [Armor Crafting](https://github.com/DentedLeft/Dented-Modding/wiki/Armor-Crafting)
 * [Crafting Materials](https://github.com/DentedLeft/Dented-Modding/wiki/Crafting-Materials)
-* [Food & Ingredients](https://github.com/DentedLeft/Dented-Modding/wiki/Food-&-Ingredients)
+* [Food & Ingredients](https://github.com/DentedLeft/Dented-Modding/wiki/Food-Changes)
 * [Horse Tack Changes](https://github.com/DentedLeft/Dented-Modding/wiki/Horse-Tack-Changes)
 * [Leather Crafting](https://github.com/DentedLeft/Dented-Modding/wiki/Leather-Crafting)
 * [Smelting Changes](https://github.com/DentedLeft/Dented-Modding/wiki/Smelting-Changes)
