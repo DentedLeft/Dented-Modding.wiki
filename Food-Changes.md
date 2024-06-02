@@ -1,7 +1,10 @@
-Max stack sizes for all foods and some potion ingredients have been reduced.
+Max stack sizes for foods have been reduced.
 
 
-Fried Eggs are also added as a low-tier food.
+Some nutrition values have been modified.
+
+
+Fried Eggs are added as a low-tier food.
 
 __Affected Items__
 
@@ -24,7 +27,6 @@ __Affected Items__
 - Cookie
 - Dried Kelp
 - Melon Slice
-- Glistering Melon Slice
 - Mutton
 - Cooked Mutton
 - Porkchop
@@ -39,5 +41,4 @@ __Affected Items__
 - Rotten Flesh
 - Salmon
 - Cooked Salmon
-- Spider Eye
 - Tropical Fish
