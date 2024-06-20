@@ -4,4 +4,4 @@ Knowledge is Power is a mod about information.
 
 ### Gameplay Changes
 * [Tooltip Information](https://github.com/DentedLeft/Dented-Modding/wiki/Tooltip-Information)
-* [Informational-Accessories](https://github.com/DentedLeft/Dented-Modding/wiki/Informational-Accessories)
+* [Informational Accessories](https://github.com/DentedLeft/Dented-Modding/wiki/Informational-Accessories)
